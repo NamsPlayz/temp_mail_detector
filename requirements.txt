@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+dnspython
+requests
+python-dotenv
+pytest
